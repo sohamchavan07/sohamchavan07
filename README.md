@@ -122,16 +122,9 @@ I'm actively taking **freelance projects**, remote opportunities, and interestin
       <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square" />
     </td>
     <td width="50%">
-      <h3>🎯 <a href="https://goalz-app.vercel.app">Goalz</a></h3>
-      <p>Personal productivity app with goal tracking, deep work sessions, and push notifications. Converted to a native APK for mobile users with offline support and background notifications via Capacitor.</p>
-      <p><strong>Stack:</strong> HTML · JS · Firebase FCM · Capacitor</p>
-      <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" colspan="2" align="center">
       <h3>💡 More coming soon...</h3>
       <p>Always building. Check back for new projects or <a href="https://www.sohamchavan.site/">visit my portfolio</a> for the full picture.</p>
+      <br/>
       <img src="https://img.shields.io/badge/Open%20to-Freelance-CC0000?style=flat-square" />
     </td>
   </tr>
