@@ -1,16 +1,12 @@
-<img align="center" alt ="coding" width ="320" height="250" src = "https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+<img align="center" alt="coding" width="320" height="250" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
 
-<h1 align="center" style="font-family: 'Arial', sans-serif; color: #2E2E2E;"> Welcome to My Profile!</h1>
+<h1 align="center" style="font-family: 'Arial', sans-serif; color: #2E2E2E;">Welcome to My Profile!</h1>
 
 <img src="https://visitor-badge.laobi.icu/badge?page_id=sh1yuu.sh1yuu" alt="visitors" />
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=CC0000&height=120&section=header" width="100%" />
-
-<div align="center">
-
-# <div align="center">
 
 # Soham Chavan
 
@@ -32,19 +28,21 @@
 ### What I'm focused on right now
 - **React + Rails** (modern component-driven UIs with the power of Rails)
 - Integrating **AI tooling** to ship faster and smarter
-Open for Work
-**![Available for Hire](https://img.shields.io/badge/Available_for_Hire-Yes-brightgreen?style=flat-square)**  
-I’m actively taking **freelance projects**, remote opportunities, and interesting collaborations.
- 
-💬 Let’s build something great — feel free to reach out!
- 
-**Portfolio** → https://www.sohamcode.online
- 
-**Email** → soham07.dev@gmail.com 
----
- 
 
- 
+### Open for Work
+
+![Available for Hire](https://img.shields.io/badge/Available_for_Hire-Yes-brightgreen?style=flat-square)
+
+I'm actively taking **freelance projects**, remote opportunities, and interesting collaborations.
+
+💬 Let's build something great — feel free to reach out!
+
+**Portfolio** → https://www.sohamcode.online
+
+**Email** → soham07.dev@gmail.com
+
+---
+
 ## 🛠️ Tech Stack
 
 **Core — Ruby on Rails Ecosystem**
@@ -61,6 +59,7 @@ I’m actively taking **freelance projects**, remote opportunities, and interest
 </div>
 
 **Frontend**
+
 <div align="center">
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -99,7 +98,7 @@ I’m actively taking **freelance projects**, remote opportunities, and interest
 ---
 
 ## 🚀 Featured Projects
- 
+
 <table>
   <tr>
     <td width="50%">
@@ -123,50 +122,45 @@ I’m actively taking **freelance projects**, remote opportunities, and interest
       <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square" />
     </td>
     <td width="50%">
-      <h3>🎓 <a href="https://students-college-portal.vercel.app/">Students College Portal</a> &nbsp;<a href="https://github.com/sohamchavan07/Students-college-portal"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a></h3>
-      <p>An AI-powered college recommendation engine — students fill out a profile and receive personalized college suggestions with AI-generated explanations. EdTech meets practical tooling.</p>
-      <p><strong>Stack:</strong> React · TypeScript · Supabase · OpenAI API · TailwindCSS</p>
-      <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
       <h3>🎯 <a href="https://goalz-app.vercel.app">Goalz</a></h3>
       <p>Personal productivity app with goal tracking, deep work sessions, and push notifications. Converted to a native APK for mobile users with offline support and background notifications via Capacitor.</p>
       <p><strong>Stack:</strong> HTML · JS · Firebase FCM · Capacitor</p>
       <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square" />
     </td>
-    <td width="50%">
+  </tr>
+  <tr>
+    <td width="50%" colspan="2" align="center">
       <h3>💡 More coming soon...</h3>
       <p>Always building. Check back for new projects or <a href="https://www.sohamchavan.site/">visit my portfolio</a> for the full picture.</p>
-      <br/>
       <img src="https://img.shields.io/badge/Open%20to-Freelance-CC0000?style=flat-square" />
     </td>
   </tr>
 </table>
+
 ---
 
-
 ## ☕ Support My Work
- 
+
 <div align="center">
+
 # If my projects or open-source work helped you, consider buying me a coffee! ❤️
- 
+
 <a href="https://buymeacoffee.com/soham_chavan" target="_blank">
   <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
 </a>
+
 **👉 (https://buymeacoffee.com/soham_chavan) 👈**
- 
+
 <br/>
 <a href="https://buymeacoffee.com/soham_chavan" target="_blank">
   <img src="./bmc_qr.png" alt="Scan to Buy Me a Coffee" width="200"/>
 </a>
+
 *Scan the QR code above to support instantly 🙌*
- 
+
 </div>
 
 ---
-
 
 ## 📊 GitHub Stats
 
@@ -177,10 +171,11 @@ I’m actively taking **freelance projects**, remote opportunities, and interest
     <img src="https://streak-stats.demolab.com?user=sohamchavan07&theme=radical&hide_border=true&background=0D1117&ring=CC0000&fire=CC0000&currStreakNum=CC0000&sideNums=ffffff&sideLabels=ffffff&dates=888888" alt="GitHub Streak" />
   </a>
 </div>
+
 ---
- 
+
 ## 🌱 Currently Learning
- 
+
 ```ruby
 soham = {
   deepening:  ["React inside Rails", "esbuild + Tailwind", "Advanced ActiveRecord"],
@@ -190,8 +185,9 @@ soham = {
   open_to:    ["Freelance projects", "Collaborations", "Remote opportunities"]
 }
 ```
- 
+
 ---
+
 <br />
 
 <div align="center">
