@@ -10,7 +10,7 @@
 
 # Soham Chavan
 
-### 🔴 Fullstack Developer &nbsp;·&nbsp; Ruby on Rails Specialist &nbsp;·&nbsp; 🇮🇳 India
+### 🔴 Fullstack Developer &nbsp;·&nbsp; Ruby on Rails.
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=CC0000&center=true&vCenter=true&width=560&lines=Building+scalable+Rails+backends+%F0%9F%9A%80;Fullstack+Dev+%7C+React+%2B+Rails;Open+to+Freelance+%26+Collaborations;EdTech+Enthusiast+%F0%9F%93%9A" alt="Typing SVG" />
 
