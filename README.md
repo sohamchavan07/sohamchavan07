@@ -23,7 +23,7 @@
 
 ---
 
-## 👋 Hi, I'm Soham — a **Rails-first Fullstack Developer**.
+##  Hi, I'm Soham  a **Rails-first Fullstack Developer**.
 
 ### What I'm focused on right now
 - **React + Rails** (modern component-driven UIs with the power of Rails)
