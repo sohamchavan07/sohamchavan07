@@ -116,7 +116,7 @@ I'm actively taking **freelance projects**, remote opportunities, and interestin
   </tr>
   <tr>
     <td width="50%">
-      <h3>✍️ <a href="https://blog.sohamchavan.site/">Blog App</a> &nbsp;<a href="https://github.com/sohamchavan07/Blog-App"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a></h3>
+      <h3>✍️ <a href="https://github.com/sohamchavan07/Blog-App">Blog App</a> &nbsp;<a href="https://github.com/sohamchavan07/Blog-App"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a></h3>
       <p>A robust blogging platform with JWT API authentication, Service Object architecture, and Devise integration. Built for developers, writers, and content creators who value speed and security.</p>
       <p><strong>Stack:</strong> Ruby on Rails · PostgreSQL · Devise · JWT · TailwindCSS</p>
       <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=flat-square" />
